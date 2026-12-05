@@ -1,0 +1,9 @@
+{
+  "name": "proof-anything",
+  "version": "0.1.0",
+  "description": "Don't trust the rewrite. Replay it. A language-agnostic record-and-replay verification gate for rewrites, ports and refactors.",
+  "license": "MIT",
+  "bin": { "proof-anything": "proof.js" },
+  "scripts": { "test": "node --test proof.test.js" },
+  "engines": { "node": ">=18" }
+}
